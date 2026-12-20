@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="draw.io" version="29.0.0">
+  <diagram name="Automations：実行結果を、次の仕事へつなぐ" id="03-automation">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10" page="0" pageWidth="1000" pageHeight="900" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Automations：実行結果を、次の仕事へつなぐ" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;fontSize=27;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="840" height="48" />
+        </mxCell>
+        <mxCell id="subtitle" value="配信の例を基にした推奨運用。具体的な承認・停止条件は導入側で設計します。" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="840" height="48" />
+        </mxCell>
+        <mxCell id="event" value="1. きっかけ&#10;定期実行／Slack／GitHub／Webhook" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="125" width="520" height="75" />
+        </mxCell>
+        <mxCell id="triage" value="2. 整理・判断&#10;重複／優先度／対象範囲を確認" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="250" width="520" height="75" />
+        </mxCell>
+        <mxCell id="work" value="3. 調査・修正・検証&#10;担当エージェントが証拠をそろえる" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="375" width="520" height="75" />
+        </mxCell>
+        <mxCell id="gate" value="4. 必要な承認&#10;条件を満たさなければ停止・相談" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FEF3C7;strokeColor=#B45309;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="500" width="520" height="75" />
+        </mxCell>
+        <mxCell id="record" value="5. 結果と学びを記録&#10;必要に応じて反映後の状態も確認" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DCFCE7;strokeColor=#15803D;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="625" width="520" height="75" />
+        </mxCell>
+        <mxCell id="e0" value="入力を取り込む" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="event" target="triage">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="対応すべき仕事を渡す" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="triage" target="work">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="成果と検証結果を提示" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="work" target="gate">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="承認・適用条件を満たしたら" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gate" target="record">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="次回も同じWorkstreamへ：過去の判断と結果を参照する。&#10;問題がなければ「変更しない」。失敗・予算超過は停止して相談する。" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="100" y="750" width="720" height="75" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
