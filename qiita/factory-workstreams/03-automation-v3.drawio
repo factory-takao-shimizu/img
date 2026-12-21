@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="draw.io" version="29.0.0">
+  <diagram name="Workstream Automations：結果をWorkstreamに戻す" id="03-automation-v3">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10" page="0" pageWidth="1000" pageHeight="820" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Workstream Automations：結果をWorkstreamに戻す" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;fontSize=27;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="840" height="48" />
+        </mxCell>
+        <mxCell id="subtitle" value="公式ドキュメントの説明を基にした概念図です。" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="840" height="48" />
+        </mxCell>
+        <mxCell id="create" value="1. 作成&#10;オーケストレーターに言葉で頼む／提案に同意する&#10;（エージェントも作成できる）" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FEF3C7;strokeColor=#B45309;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="170" y="125" width="560" height="100" />
+        </mxCell>
+        <mxCell id="trigger" value="2. きっかけ&#10;Scheduled ／ Slack ／ GitHub ／ Webhook" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="170" y="280" width="560" height="80" />
+        </mxCell>
+        <mxCell id="run" value="3. 実行&#10;結果が届くセッションのマシンで実行" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="170" y="415" width="560" height="80" />
+        </mxCell>
+        <mxCell id="deliver" value="4. 結果が届く&#10;通常は、自動化を作ったセッション&#10;（オーケストレーターまたはエージェント）" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DCFCE7;strokeColor=#15803D;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="170" y="550" width="560" height="100" />
+        </mxCell>
+        <mxCell id="e0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="create" target="trigger">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="trigger" target="run">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="run" target="deliver">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note0" value="実行場所による違い：クラウド＝ノートPCを閉じても実行 ／ Remote Control＝その&#10;コンピューターがオンラインの間 ／ Local＝デスクトップアプリの起動中&#10;管理：Automationsタブで一時停止・再開・削除・Run now" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="690" width="830" height="95" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

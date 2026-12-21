@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net" agent="draw.io" version="29.0.0">
+  <diagram name="Agent Profile：依頼者と実行主体を分ける" id="02-identity-v3">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10" page="0" pageWidth="1000" pageHeight="820" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Agent Profile：依頼者と実行主体を分ける" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;fontSize=27;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="840" height="48" />
+        </mxCell>
+        <mxCell id="subtitle" value="Workstream＝目標　／　Agent Profile＝誰として、何にアクセスして動くか" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="840" height="48" />
+        </mxCell>
+        <mxCell id="people" value="Accessで許可された人&#10;人 A ・ 人 B ・ 人 C" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FEF3C7;strokeColor=#B45309;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="135" width="300" height="100" />
+        </mxCell>
+        <mxCell id="profile" value="Agent Profile&#10;組織の実行主体・モデル・指示" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="440" y="135" width="400" height="100" />
+        </mxCell>
+        <mxCell id="work" value="複数人で使うWorkstream&#10;Profileとして動く" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="440" y="315" width="400" height="100" />
+        </mxCell>
+        <mxCell id="services" value="Profileに与えた接続先&#10;リポジトリ／コネクター／APIキー" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DCFCE7;strokeColor=#15803D;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="440" y="505" width="400" height="100" />
+        </mxCell>
+        <mxCell id="personal" value="個人の接続&#10;共同セッションとは分けて管理" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="315" width="300" height="100" />
+        </mxCell>
+        <mxCell id="limits" value="必要な認証情報を選んで与える&#10;接続にはDroid専用のアカウント" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="505" width="300" height="100" />
+        </mxCell>
+        <mxCell id="e0" value="利用" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="people" target="profile">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="実行主体・設定" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="profile" target="work">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Profileの権限で操作" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="work" target="services">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#475569;fontColor=#334155;fontFamily=Noto Sans CJK JP;fontSize=15;labelBackgroundColor=#ffffff;dashed=1;" edge="1" parent="1" source="limits" target="services">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note0" value="公式ドキュメントより：Profileを使える人は誰でも、&#10;そのProfileの権限（接続先を含む）で作業できます。" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#172033;fontFamily=Noto Sans CJK JP;fontSize=18;spacing=12;align=center;verticalAlign=middle;fontSize=16;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="660" width="820" height="80" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
